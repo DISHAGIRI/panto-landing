@@ -1,6 +1,6 @@
 import "./Experience.css";
 
-export default function Experience() {
+export default function experience() {
   return (
     <section className="experience">
       <div className="experience-container">

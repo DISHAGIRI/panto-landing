@@ -1,11 +1,13 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import WhyUs from "./components/WhyUs";
-import Products from "./components/Products";
-import Experience from "./components/Experience";
-import Materials from "./components/Materials";
-import Testimonials from "./components/Testimonials";
-import Footer from "./components/Footer";
+import Navbar from "./components/navbar.jsx";
+import Hero from "./components/hero.jsx";
+import WhyUs from "./components/WhyUs.jsx";
+import Products from "./components/Products.jsx";
+import Experience from "./components/Experience.jsx";
+import Materials from "./components/Materials.js";
+import Testimonials from "./components/Testimonials.jsx";
+import Footer from "./components/Footer.jsx";
+
+
 
 function App() {
   return (
@@ -13,7 +15,7 @@ function App() {
       <Navbar />
       <Hero />
       <WhyUs />
-      <Products />     {/* ✅ ONLY ONCE */}
+      <Products />   {/* render only once */}
       <Experience />
       <Materials />
       <Testimonials />
