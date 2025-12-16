@@ -1,6 +1,6 @@
 import "./Hero.css";
 
-function Hero() {
+export default function Hero() {
   return (
     <section className="hero">
       <h1>
@@ -12,9 +12,7 @@ function Hero() {
         and modern with ease and speed.
       </p>
 
-      <button className="hero-btn">Shop Now</button>
+      <button>Shop Now</button>
     </section>
   );
 }
-
-export default Hero;
