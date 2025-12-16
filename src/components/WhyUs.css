@@ -1,0 +1,35 @@
+.whyus {
+  text-align: center;
+}
+
+.whyus-title {
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+.whyus-points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.whyus-card {
+  padding: 30px;
+}
+
+.whyus-card h4 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.whyus-card p {
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .whyus-points {
+    grid-template-columns: 1fr;
+  }
+}

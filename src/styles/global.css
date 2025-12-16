@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --primary: #E58411;
+  --dark: #1E1E1E;
+  --gray: #8D8D8D;
+  --light: #F7F7F7;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--dark);
+  background-color: var(--white);
+}
+
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 20px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+section > * {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+section {
+  padding: 100px 20px;   /* 🔴 CREATES GAP BETWEEN SECTIONS */
+}
+section:not(:first-child) {
+  border-top: 1px solid #f0f0f0;
+}
